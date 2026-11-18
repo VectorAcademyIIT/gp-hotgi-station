@@ -1,0 +1,108 @@
+# Website editor for Gram Panchayat Hotgi Station
+# Login: https://gp-hotgi-station.netlify.app/admin/
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: "Website update – {{slug}} (by {{author-name}})"
+    uploadMedia: "Photo upload – {{path}}"
+
+site_url: https://gp-hotgi-station.netlify.app
+display_url: https://gp-hotgi-station.netlify.app
+logo_url: /static/img/favicon.svg
+locale: en
+
+media_folder: assets/photos/uploads
+public_folder: /assets/photos/uploads
+
+collections:
+  - name: website
+    label: "संकेतस्थळ माहिती / Website content"
+    editor: { preview: false }
+    files:
+
+      - name: notices
+        label: "घोषणा व सूचना / Notices"
+        file: content/notices.json
+        fields:
+          - name: items
+            label: "घोषणा / Notices"
+            label_singular: "घोषणा / Notice"
+            widget: list
+            summary: "{{fields.date}} – {{fields.title_mr}}"
+            hint: "नवीन घोषणा 'Add' ने जोडा. सर्वात नवीन घोषणा आपोआप वर दिसते. / Newest notice shows first automatically."
+            fields:
+              - { name: date, label: "दिनांक / Date", widget: datetime, format: "YYYY-MM-DD", date_format: "DD-MM-YYYY", time_format: false }
+              - { name: title_mr, label: "मथळा (मराठी) / Title (Marathi)", widget: string }
+              - { name: title_en, label: "मथळा (इंग्रजी) / Title (English)", widget: string, required: false, hint: "रिकामे ठेवल्यास इंग्रजी पानावरही मराठी मथळा दिसेल." }
+              - { name: link, label: "PDF / लिंक (ऐच्छिक) / Link (optional)", widget: string, required: false, hint: "उदा. परिपत्रकाची PDF लिंक" }
+              - { name: new, label: "'NEW' चिन्ह दाखवा / Show NEW badge", widget: boolean, default: true, required: false }
+
+      - name: members
+        label: "सरपंच व सदस्य / Sarpanch & members"
+        file: content/members.json
+        fields:
+          - name: items
+            label: "सदस्य / Members"
+            label_singular: "सदस्य / Member"
+            widget: list
+            summary: "{{fields.role_mr}} – {{fields.name_mr}}"
+            hint: "क्रम बदलण्यासाठी डावीकडील ⋮⋮ धरून वर-खाली ओढा. / Drag to reorder."
+            fields:
+              - { name: name_mr, label: "नाव (मराठी) / Name (Marathi)", widget: string }
+              - { name: name_en, label: "नाव (इंग्रजी) / Name (English)", widget: string, required: false }
+              - { name: role_mr, label: "पद (मराठी) / Role (Marathi)", widget: string, hint: "उदा. सरपंच, उपसरपंच, ग्रामपंचायत सदस्य" }
+              - { name: role_en, label: "पद (इंग्रजी) / Role (English)", widget: string, required: false, hint: "e.g. Sarpanch, Upsarpanch, GP Member" }
+              - { name: photo, label: "फोटो (संमतीने) / Photo (with consent)", widget: image, required: false, choose_url: false }
+
+      - name: projects
+        label: "विकास कामे / Projects"
+        file: content/projects.json
+        fields:
+          - name: ongoing
+            label: "सुरू असलेले प्रकल्प / Ongoing projects"
+            label_singular: "प्रकल्प / Project"
+            widget: list
+            summary: "{{fields.mr}}"
+            required: false
+            fields:
+              - { name: mr, label: "कामाचे नाव (मराठी) / Work (Marathi)", widget: string }
+              - { name: en, label: "कामाचे नाव (इंग्रजी) / Work (English)", widget: string, required: false }
+          - name: completed
+            label: "पूर्ण प्रकल्प / Completed projects"
+            label_singular: "प्रकल्प / Project"
+            widget: list
+            summary: "{{fields.mr}}"
+            required: false
+            hint: "काम पूर्ण झाल्यावर ते 'सुरू असलेले' मधून काढून येथे जोडा."
+            fields:
+              - { name: mr, label: "कामाचे नाव (मराठी) / Work (Marathi)", widget: string }
+              - { name: en, label: "कामाचे नाव (इंग्रजी) / Work (English)", widget: string, required: false }
+
+      - name: gallery
+        label: "फोटो गॅलरी / Photo gallery"
+        file: content/gallery.json
+        fields:
+          - name: albums
+            label: "अल्बम / Albums"
+            label_singular: "अल्बम / Album"
+            widget: list
+            summary: "{{fields.title_mr}}"
+            hint: "नवीन कार्यक्रमाचा अल्बम 'Add' ने जोडा. लहान मुलांचे ओळखता येणारे फोटो टाळा."
+            fields:
+              - name: category
+                label: "विभाग / Section"
+                widget: select
+                default: projects
+                options:
+                  - { label: "प्रकल्प, शिबिरे व जनजागृती / Projects & camps", value: projects }
+                  - { label: "उत्सव व जयंती / Festivals", value: celebrations }
+              - { name: title_mr, label: "कार्यक्रमाचे नाव (मराठी) / Title (Marathi)", widget: string }
+              - { name: title_en, label: "कार्यक्रमाचे नाव (इंग्रजी) / Title (English)", widget: string, required: false }
+              - { name: date, label: "दिनांक (ऐच्छिक) / Date (optional)", widget: datetime, format: "YYYY-MM-DD", date_format: "DD-MM-YYYY", time_format: false, required: false }
+              - name: photos
+                label: "फोटो / Photos"
+                label_singular: "फोटो / Photo"
+                widget: list
+                fields:
+                  - { name: image, label: "फोटो / Photo", widget: image, choose_url: false }

@@ -1,0 +1,327 @@
+{
+  "albums": [
+    {
+      "category": "projects",
+      "title_mr": "मुख्यमंत्री समृद्ध पंचायतराज अभियान 2.0 – नियोजनाबाबत ग्रामसभा",
+      "title_en": "Gram Sabha on planning for CM Samruddha Panchayatraj Abhiyan 2.0",
+      "date": "2026-02-10",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a1.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "जि.प. शाळा होटगी स्टेशन – गुणवंत विद्यार्थ्यांचा सत्कार",
+      "title_en": "ZP School Hotgi Station – felicitation of meritorious students",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a2.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "आयुष्मान भारत कार्ड वाटप शिबिर",
+      "title_en": "Ayushman Bharat card distribution camp",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a3.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "दुष्काळ पंचनाम्याबाबत जनजागृती",
+      "title_en": "Awareness meeting on drought assessment (panchnama)",
+      "date": "2026-09-30",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a4.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "पल्स पोलिओ – घरोघरी लसीकरण",
+      "title_en": "Pulse Polio – door-to-door vaccination",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a5.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "प्लास्टिक बंदीबाबत प्रतिज्ञा",
+      "title_en": "Pledge against plastic",
+      "date": "2026-05-01",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a6.jpg"
+        },
+        {
+          "image": "/assets/photos/events/a10.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "बाल सभा",
+      "title_en": "Children's assembly (Bal Sabha)",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a7.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "\"माझं गाव आरोग्य संपन्न गाव\" अभियान – पूर्वतयारी गावसभा",
+      "title_en": "Village meeting to prepare for the \"My Village, Healthy Village\" campaign",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a8.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "वृक्षारोपण – उर्दू शाळा होटगी स्टेशन",
+      "title_en": "Tree plantation – Urdu School Hotgi Station",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/a9.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "स्वच्छता अभियान",
+      "title_en": "Cleanliness drive",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/z1-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-2.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-3.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-4.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-5.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-6.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-7.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-8.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-9.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-10.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z1-11.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "स्वच्छता अभियान – 2",
+      "title_en": "Cleanliness drive – 2",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/z5-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z5-2.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z5-3.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z5-4.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z5-5.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "वृक्ष लागवड",
+      "title_en": "Tree planting",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/z2-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z2-2.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z2-3.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z2-4.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z2-5.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "वृक्षारोपण",
+      "title_en": "Tree plantation",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/z6-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z6-2.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z6-3.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z6-4.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z6-5.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "गावात रक्तदान शिबिर",
+      "title_en": "Blood donation camp in the village",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/z3-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z3-2.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z3-3.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z3-4.jpg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "गावातील तरुणांनी एकत्र येऊन रस्त्यावरील खड्डे बुजवले",
+      "title_en": "Village youth came together to fill potholes on the road",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/z4-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z4-2.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z4-3.jpg"
+        },
+        {
+          "image": "/assets/photos/events/z4-4.jpg"
+        }
+      ]
+    },
+    {
+      "category": "celebrations",
+      "title_mr": "छत्रपती शिवाजी महाराज जयंती – ग्रामपंचायत कार्यालय",
+      "title_en": "Chhatrapati Shivaji Maharaj Jayanti at the Gram Panchayat office",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/c-shivjayanti.jpg"
+        }
+      ]
+    },
+    {
+      "category": "celebrations",
+      "title_mr": "नवरात्र उत्सव व देवीची मिरवणूक",
+      "title_en": "Navratri festival and the Devi procession",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/c1-6.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c1-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c1-2.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c1-3.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c1-4.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c1-5.jpg"
+        }
+      ]
+    },
+    {
+      "category": "celebrations",
+      "title_mr": "हनुमान जयंती उत्सव",
+      "title_en": "Hanuman Jayanti Utsav",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/c2-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c2-2.jpg"
+        }
+      ]
+    },
+    {
+      "category": "celebrations",
+      "title_mr": "पुण्यश्लोक अहिल्यादेवी होळकर जयंतीनिमित्त विविध उपक्रम",
+      "title_en": "Activities to mark Punyashlok Ahilyadevi Holkar Jayanti",
+      "date": "",
+      "photos": [
+        {
+          "image": "/assets/photos/events/c3-1.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c3-2.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c3-3.jpg"
+        },
+        {
+          "image": "/assets/photos/events/c3-4.jpg"
+        }
+      ]
+    }
+  ]
+}

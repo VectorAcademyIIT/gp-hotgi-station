@@ -1,0 +1,15 @@
+[build]
+  publish = "."
+  # Rebuilds notices, members, projects and gallery from content/*.json
+  command = "python3 cms/render.py"
+
+[[redirects]]
+  from = "/"
+  to = "/mr/index.html"
+  status = 302
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Cache-Control = "no-cache"

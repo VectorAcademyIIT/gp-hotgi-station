@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name_mr": "श्रीमती निलम लक्ष्मण भोसले",
+      "name_en": "Smt. Nilam Laxman Bhosale",
+      "role_mr": "सरपंच",
+      "role_en": "Sarpanch",
+      "photo": "/assets/people/sarpanch.jpg"
+    },
+    {
+      "name_mr": "श्री. सुभाष रामचंद्र पटणे",
+      "name_en": "Shri. Subhash Ramchandra Patane",
+      "role_mr": "उपसरपंच",
+      "role_en": "Upsarpanch",
+      "photo": ""
+    },
+    {
+      "name_mr": "श्रीमती मीना घनश्याम पोरे",
+      "name_en": "Smt. Mina Ghansham Pore",
+      "role_mr": "ग्रामपंचायत सदस्य",
+      "role_en": "GP Member",
+      "photo": ""
+    },
+    {
+      "name_mr": "श्रीमती गायत्री कुणाल ठक्के",
+      "name_en": "Smt. Gayatri Kunal Thakke",
+      "role_mr": "ग्रामपंचायत सदस्य",
+      "role_en": "GP Member",
+      "photo": ""
+    },
+    {
+      "name_mr": "श्री. जगन्नाथ शिवाजी गायकवाड",
+      "name_en": "Shri. Jagannath Shivaji Gaikwad",
+      "role_mr": "ग्रामपंचायत सदस्य",
+      "role_en": "GP Member",
+      "photo": ""
+    }
+  ]
+}
