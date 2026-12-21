@@ -322,6 +322,44 @@
           "image": "/assets/photos/events/c3-4.jpg"
         }
       ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "मुख्यमंत्री पंचायत राज अभियान अंतर्गत होटगी स्टेशन हिंदू स्मशानभूमी येथे स्वच्छता अभियान ",
+      "date": "2026-12-16",
+      "photos": [
+        {
+          "image": "/assets/photos/uploads/whatsapp-image-2026-12-21-at-3.01.00-pm.jpeg"
+        },
+        {
+          "image": "/assets/photos/uploads/whatsapp-image-2026-12-21-at-3.01.00-pm-1-.jpeg"
+        },
+        {
+          "image": "/assets/photos/uploads/whatsapp-image-2026-12-21-at-3.01.17-pm.jpeg"
+        }
+      ]
+    },
+    {
+      "category": "projects",
+      "title_mr": "मुख्यमंत्री पंचायत राज अभियान अंतर्गत होटगी स्टेशन  शाळा परिसर व चर्च  येथे  स्वच्छता अभियान ",
+      "date": "2026-12-20",
+      "photos": [
+        {
+          "image": "/assets/photos/uploads/whatsapp-image-2026-12-21-at-3.08.51-pm-1-.jpeg"
+        },
+        {
+          "image": "/assets/photos/uploads/whatsapp-image-2026-12-21-at-3.08.51-pm.jpeg"
+        },
+        {
+          "image": "/assets/photos/uploads/whatsapp-image-2026-12-21-at-3.08.55-pm.jpeg"
+        },
+        {
+          "image": "/assets/photos/uploads/whatsapp-image-2026-12-21-at-3.08.55-pm-1-.jpeg"
+        },
+        {
+          "image": "/assets/photos/uploads/whatsapp-image-2026-12-21-at-3.08.52-pm-2-.jpeg"
+        }
+      ]
     }
   ]
 }
